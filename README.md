@@ -17,5 +17,5 @@ i vizualizaciju podataka o toku igre.
 
 ## Članovi tima
 
-- Dražen Božić – broj indeksa
-- Ime i prezime – broj indeksa
+- Dražen Božić – SV56/2023
+- Nikola Stevanović – SV71/2023
